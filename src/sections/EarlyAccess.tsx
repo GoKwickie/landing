@@ -75,7 +75,7 @@ const EarlyAccess: React.FC = () => {
                             </h2>
                             <p className="mt-5 max-w-md text-lg leading-relaxed text-white/75">
                                 Join the waitlist and we'll tell you the moment
-                                we launch in your city.
+                                we launch in Minna.
                             </p>
                             <ul className="mt-8 space-y-4">
                                 {perks.map(({ Icon, text }) => (
@@ -147,7 +147,7 @@ const EarlyAccess: React.FC = () => {
                                                 id="waitlist-phone"
                                                 type="tel"
                                                 autoComplete="tel"
-                                                placeholder="+254 700 000 000"
+                                                placeholder="+234 800 000 0000"
                                                 value={phone}
                                                 onChange={(e) => setPhone(e.target.value)}
                                                 disabled={loading}

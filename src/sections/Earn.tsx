@@ -22,7 +22,7 @@ const Earn: React.FC = () => {
                         className="max-w-md text-lg leading-relaxed text-cream/75 md:justify-self-end"
                     >
                         We're building goKwickie with the drivers, riders and
-                        businesses in your city. Register your interest and
+                        businesses of Minna. Register your interest and
                         we'll onboard early partners first.
                     </p>
                 </div>

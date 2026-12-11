@@ -1,6 +1,6 @@
 import React from "react";
 import { Globe, ChevronDown } from "lucide-react";
-import logo from "../assets/logo.png";
+import Logo from "./Logo";
 
 const links = [
     { label: "Services", href: "#services" },
@@ -16,13 +16,7 @@ const Navbar: React.FC = () => {
                 className="container flex h-16 items-center justify-between gap-6"
             >
                 <a href="#top" className="shrink-0" aria-label="goKwickie home">
-                    <img
-                        src={logo}
-                        alt="goKwickie"
-                        width={196}
-                        height={32}
-                        className="block h-7 w-auto md:h-8"
-                    />
+                    <Logo />
                 </a>
 
                 <ul className="hidden items-center gap-8 md:flex">

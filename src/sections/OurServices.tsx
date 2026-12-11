@@ -13,7 +13,7 @@ const services = [
     {
         tag: "Rides",
         title: "City Tours",
-        description: "Get a car in seconds and ride around town in style.",
+        description: "Get a car in seconds and ride around Minna in style.",
         cta: "Catch a ride",
         image: imgCityTours,
         alt: "Passenger waving from a car window",
@@ -72,7 +72,7 @@ const OurServices: React.FC = () => {
                         className="max-w-md text-lg leading-relaxed text-ink-muted md:justify-self-end"
                     >
                         Rides around town, food from the spots you love and
-                        parcels across the city. Book them all from the same
+                        parcels across Minna. Book them all from the same
                         place.
                     </p>
                 </div>

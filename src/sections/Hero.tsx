@@ -41,7 +41,7 @@ const Hero: React.FC = () => {
                             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-500 opacity-70 motion-reduce:hidden" />
                             <span className="relative inline-flex h-2 w-2 rounded-full bg-brand-600" />
                         </span>
-                        Launching soon. Get early access
+                        Launching soon in Minna
                     </p>
 
                     <h1 className="mt-7 text-[clamp(2.75rem,6.2vw,5rem)] font-extrabold leading-[0.92] tracking-[-0.035em] text-ink">
@@ -72,7 +72,7 @@ const Hero: React.FC = () => {
                     </h1>
 
                     <p className="mt-7 max-w-md animate-rise text-lg leading-relaxed text-ink-muted [animation-delay:320ms] md:text-xl">
-                        Rides, meals and deliveries in one app. We keep your day
+                        Rides, meals and deliveries in one app. We keep Minna
                         moving, fast.
                     </p>
 

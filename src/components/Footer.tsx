@@ -1,6 +1,6 @@
 import React from "react";
 import { Instagram, Facebook, Twitter, Music } from "lucide-react";
-import logo from "../assets/logo.png";
+import Logo from "./Logo";
 
 const footerColumns = [
     {
@@ -40,7 +40,7 @@ const footerColumns = [
     },
     {
         heading: "Location",
-        links: ["Our cities", "Our Outlets"],
+        links: ["Minna, Niger State", "Our Outlets"],
     },
     {
         heading: "For Businesses",
@@ -70,17 +70,11 @@ const Footer: React.FC = () => {
             <div className="container py-14 md:py-20">
                 <div className="flex flex-col gap-6 border-b border-white/10 pb-10 md:flex-row md:items-center md:justify-between">
                     <div>
-                        <a href="#top" aria-label="goKwickie home">
-                            <img
-                                src={logo}
-                                alt="goKwickie"
-                                width={196}
-                                height={32}
-                                className="h-8 w-auto brightness-0 invert"
-                            />
+                        <a href="#top" className="inline-block" aria-label="goKwickie home">
+                            <Logo inverted />
                         </a>
                         <p className="mt-3 max-w-xs text-sm text-white/60">
-                            Rides, meals and deliveries that keep your day
+                            Rides, meals and deliveries that keep Minna
                             moving.
                         </p>
                     </div>

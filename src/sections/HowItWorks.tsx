@@ -1,16 +1,20 @@
 import React from "react";
-import mapPhone from "../assets/map-on-phone.png";
+import MinnaMap from "../components/MinnaMap";
 import riderHoldingMap from "../assets/rider-holding--map.jpg";
 import receiveImg from "../assets/woman-red-cap-shirt-giving-packages.jpg";
 import patternSvg from "../assets/pattern.svg";
 
-const steps = [
+const steps: {
+    title: string;
+    description: string;
+    /** Omitted for Book, which shows the Minna map instead of a photo. */
+    image?: string;
+    alt?: string;
+    imgPos?: string;
+}[] = [
     {
         title: "Book",
         description: "Pick a ride, a meal or a delivery and confirm in a few taps.",
-        image: mapPhone,
-        alt: "Booking screen with a map on a phone",
-        imgPos: "object-top",
     },
     {
         title: "Track",
@@ -76,13 +80,17 @@ const HowItWorks: React.FC = () => {
                                 </p>
                             </div>
                             <div className="col-span-2 h-44 overflow-hidden rounded-2xl bg-brand-50 sm:col-span-1 sm:h-32 sm:w-40 md:h-36 md:w-52">
-                                <img
-                                    src={step.image}
-                                    alt={step.alt}
-                                    loading="lazy"
-                                    decoding="async"
-                                    className={`h-full w-full object-cover ${step.imgPos}`}
-                                />
+                                {step.image ? (
+                                    <img
+                                        src={step.image}
+                                        alt={step.alt}
+                                        loading="lazy"
+                                        decoding="async"
+                                        className={`h-full w-full object-cover ${step.imgPos}`}
+                                    />
+                                ) : (
+                                    <MinnaMap className="h-full w-full" />
+                                )}
                             </div>
                         </li>
                     ))}
